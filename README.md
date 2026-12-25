@@ -4,13 +4,15 @@
 
 ## 下載
 
-1. 到 [Releases](https://github.com/SeanHsu324/CabLink/releases/latest) 下載 **CabLink-Windows-x64.zip**，完整解壓縮到一般資料夾（不要放 Program Files）。
-2. 關閉遊戲，開啟 CabLink 資料夾裡的 **CabLink.exe**，照畫面完成設定。
+1. 下載 **[CabLinkSetup.exe](https://github.com/SeanHsu324/CabLink/releases/latest/download/CabLinkSetup.exe)**，點兩下，按「安裝」。它會下載最新版本並建立捷徑，不需要系統管理員權限。
+2. 關閉遊戲，開啟 **CabLink**，照畫面完成設定。
 3. 之後有新版時，CabLink 會自己跳出通知，按「更新」即可。
 
-需要 64 位元 Windows 和 Microsoft Edge WebView2。程式沒有購買數位簽章，第一次開啟時 Windows 可能顯示「不明發行者」。詳細說明在 ZIP 內的 CabLink.md。
+需要 64 位元 Windows 和 Microsoft Edge WebView2。程式沒有購買數位簽章，第一次開啟時 Windows 可能顯示「不明發行者」。確認檔案是從這個頁面下載後，可按「其他資訊」再按「仍要執行」。
 
-Releases 裡的 cablink-app.zip、cablink-ui.zip 和 update.json 供 CabLink 自動更新使用，不需要自己下載。
+不想用安裝程式時，也可以到 [Releases](https://github.com/SeanHsu324/CabLink/releases/latest) 下載 CabLink-Windows-x64.zip，完整解壓縮到一般資料夾（不要放 Program Files），再開啟 CabLink.exe。詳細說明在 ZIP 內的 CabLink.md。
+
+Releases 裡的 cablink-app.zip、cablink-ui.zip 和 update.json 供 CabLink 自動更新使用，不需要自己下載。3.0.0 安裝程式的原始碼在 CabLinkSetup-Source.zip。
 
 ## 授權與原作者
 
